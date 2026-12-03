@@ -1,5 +1,5 @@
 {
-  "name": "hkpa-roaster",
+  "name": "hkpa-roster",
   "private": true,
   "version": "0.1.0",
   "type": "module",
@@ -17,6 +17,7 @@
     "vite": "latest"
   },
   "devDependencies": {
+    "@azure/static-web-apps-cli": "^2.1.0",
     "@types/node": "^22.10.2",
     "@types/react": "^19.0.3",
     "@types/react-dom": "^19.0.2",

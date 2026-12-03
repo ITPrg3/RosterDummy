@@ -1,4 +1,4 @@
-# HKPA Roaster
+# HKPA Roster
 
 - [x] Project requirements defined: React + TypeScript, modern responsive role-aware operations UI.
 - [x] Project scaffold completed in the workspace root.
