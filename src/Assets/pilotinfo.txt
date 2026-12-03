@@ -1,0 +1,151 @@
+Name	Short Name	Code	Group	LOA	Highlight Color	Leave Group	
+1.	AU C.H.	歐	117	A	0.00		3	 
+2.	AU S.C.	世	172	A	0.00	#ffffff	3	 
+3.	BUTT T.F.	畢	197	A	250.00	#ffffff	5	 
+4.	CHAN C.L.	CHAN C.L.	0		0.00		0	 
+5.	CHAN C.M.	寶	129	A	0.00		1	 
+6.	CHAN M.B.	波	158	A	0.00		1	 
+7.	CHAN M.S.	銘	86	A	0.00	#ffffff	3	 
+8.	CHAN P. K.	陳	186	A	364.00	#ffffff	2	 
+9.	CHAN P.H.	CHAN P.H.	0		0.00		0	 
+10.	CHAN T.K.	桂	125	A	0.00	#ffff00	5	 
+11.	CHAN W.L.	亮	215	A	210.00	#ffffff	2	 
+12.	CHAN Y.B.	汝	115	A	0.00		3	 
+13.	CHAN Y.H.	月	84		160.00	#ffffff	0	 
+14.	CHENG H.Y.	鄭	188	A	364.00	#ffffff	4	 
+15.	CHEUNG K.H..	張	203	A	250.00	#ffffff	2	 
+16.	CHIANG O.T.	蔣	138	A	0.00	#eeff00	4	 
+17.	CHIN K.L.	錢	120	A	0.00	#fff700	3	 
+18.	CHIN W.C.	CHIN W.C.	0		0.00		0	 
+19.	CHING K.M.	程	146	A	0.00	#ffffff	1	 
+20.	CHIU P.M.	趙	147	A	0.00	#ffff00	2	 
+21.	CHOI K.C.	蔡	201	A	250.00	#ffffff	4	 
+22.	CHOW H. T.	漢	206	A	250.00	#ffffff	1	 
+23.	CHOW H. Y.	賢	187	A	364.00	#fcf8f8	3	 
+24.	CHOW M.W.	周	128	A	0.00		3	 
+25.	CHOW S.Y.	愚	54		0.00	#ffffff	0	 
+26.	CHU W.S.	朱	134	A	0.00	#ffffff	0	 
+27.	CHUN W.T.	秦	143	A	0.00		4	 
+28.	CHUNG W.C.	鍾	155		300.00	#ffffff	0	 
+29.	EDWIN FUNG	馮	171	A	0.00	#fdfcfc	2	 
+30.	FAN S.C.	頌	195	A	300.00	#ffffff	4	 
+31.	FAN W.B.	FAN W.B.	0		0.00		0	 
+32.	FU M.C.	符	72		0.00	#ffffff	0	 
+33.	FUNG C.W.	華	177	A	0.00	#ffffff	2	 
+34.	FUNG K.W.	家	137	A	0.00	#ffff00	5	 
+35.	H. C. NG	伍	207	A	250.00	#ffffff	1	 
+36.	HAW W.M.	賀	119	A	0.00		1	 
+37.	HO C. F.	何	204	A	250.00	#ffffff	2	 
+38.	HO C.K.	智	183	A	0.00	#ffffff	3	 
+39.	HO L.F.	HO L.F.	0		0.00		0	 
+40.	HO M.T.	添	182	A	0.00	#f7f7f7	5	 
+41.	HO S.C.	善	212	A	210.00	#ffffff	1	 
+42.	HO T.Y.	HO T.Y.	0		0.00		0	 
+43.	HO W.H.	恒	141	A	0.00	#ffff00	2	 
+44.	HO W.M.	文	99		160.00	#fafafa	0	 
+45.	HUI C.C.	助	127	A	160.00	#f2f2f2	1	 
+46.	HUI K.K.	HUI K.K.	0		210.00		2	 
+47.	HUI M.K.	HUI M.K.	0		0.00		0	 
+48.	HUNG C.T.	洪	169	A	0.00	#ffff00	5	 
+49.	IP KA CHUN	俊	185	A	0.00	#ffffff	4	 
+50.	IP W.C.	永	61		160.00		0	 
+51.	K.Y. LEE	廣	150	A	0.00	#ffff00	3	 
+52.	KARL LAM	KARL LAM	0		0.00		0	 
+53.	KIU C.M.	喬	154		0.00	#ffffff	0	 
+54.	KUNG W.K.	龔	157		0.00		0	 
+55.	KWAN K.K.	關	166		0.00	#ffffff	0	 
+56.	KWOK C.	KWOK C.	0		0.00		0	 
+57.	KWOK K.W.	郭	218	A	180.00	#ffffff	1	 
+58.	KWOK Y.M.	耀	151	A	0.00	#ffff00	2	 
+59.	KWONG K.S.	鄺	191	A	300.00	#ffffff	4	 
+60.	LAI K.T.	丹	198	A	250.00	#ffffff	4	 
+61.	LAI W.L.	黎	149	A	0.00	#fff700	3	 
+62.	LAI Y.C.	財	116	A	0.00		5	 
+63.	LAM C.M.	謀	152	A	0.00	#ffff00	2	 
+64.	LAM C.T.	庭	189	A	364.00	#f8f7f7	2	 
+65.	LAM H.T.	灝	196	A	300.00	#ffffff	5	 
+66.	LAM S.W.	林	124	A	0.00		2	 
+67.	LAM W.M.	明	135	A	0.00		2	 
+68.	LAU H.K.	劉	111		0.00		0	 
+69.	LAW K.P.	斌	112	A	0.00	#ffff00	4	 
+70.	LAW T.F.	羅	73		160.00	#ffffff	0	 
+71.	LEE C.K.	傑	219	A	180.00	#ffffff	1	 
+72.	LEE K.C.	同	213	A	210.00	#ffffff	1	 
+73.	LEE K.M.	建	91		0.00	#ffffff	0	 
+74.	LEE K.W.	冠	80	A	0.00	#f9f9f6	5	 
+75.	LEE M.K.	兒	210	A	250.00	#ffffff	4	 
+76.	LEE W.C.	政	181	A	0.00	#ffffff	4	 
+77.	LEUNG C.Y.	梁	160		0.00	#ffffff	0	 
+78.	LEUNG K.S.	宋	46		150.00	#ffffff	0	 
+79.	LEUNG P.F.	輝	114		0.00	#ffffff	0	 
+80.	LEUNG Y.M.	育	180	A	0.00	#fafafa	3	 
+81.	LI C.Y.	如	92		0.00	#ffffff	2	 
+82.	LI S.L.	嶺	68		160.00		0	 
+83.	LI T.H.	謙	214	A	210.00	#ffffff	5	 
+84.	LI W.K.	李	145		0.00	#fafafa	0	 
+85.	LING K.W.	凌	100		0.00	#ffffff	0	 
+86.	LO W.K.	盧	167		0.00	#ffffff	0	 
+87.	MA S.K.	馬	97	A	0.00		5	 
+88.	MAK K.C.	國	130		0.00	#ffffff	0	 
+89.	MAK W.L.	偉	140	A	0.00		1	 
+90.	MAK W.Y.	麥	102		0.00	#ffffff	0	 
+91.	MARTIN YUEN	袁	156	A	160.00	#ffffff	3	 
+92.	MICHAEL LEE	高	194	A	300.00	#ffffff	1	 
+93.	MIKE HUI	米	179	A	0.00	#ffffff	2	 
+94.	MOK K.H.	莫	205	A	250.00	#ffffff	1	 
+95.	MOK K.Y.	尤	104		0.00	#ffffff	0	 
+96.	NG F.L.	麟	103	A	0.00	#ffff00	2	 
+97.	NG H.C.	興	122		0.00	#ffffff	0	 
+98.	NG H.T.	東	211	A	250.00	#ffffff	5	 
+99.	NG J.D.	吳	216	A	210.00	#ffffff	2	 
+100.	NG K.M.	吳	126		0.00	#ffffff	0	 
+101.	NG W.H.	軒	209	A	250.00	#ffffff	5	 
+102.	NG W.S.	漩	190	A	350.00	#fafafa	2	 
+103.	NGAI W.K.	魏	174	A	0.00	#ffff00	5	 
+104.	PANG M.S.	山	118		0.00	#ffffff	0	 
+105.	PAU S.H.	鮑	0		0.00	#ffffff	0	 
+106.	PETER WONG	黃	136	A	0.00		3	 
+107.	POON C.K.	潘	101		0.00	#ffffff	0	 
+108.	POON Y. T.	裕	199	A	250.00	#ffffff	1	 
+109.	QC	QC	0		0.00		0	 
+110.	SHAM Y.T.	岑	113		0.00	#ffffff	0	 
+111.	SHIU K.F.	蕭	148	A	0.00	#ffff00	1	 
+112.	SIU C.C.	齊	168	A	0.00	#fbff00	1	 
+113.	SIU L.K.	勤	165	A	0.00	#ffff00	4	 
+114.	SO CRAIG	虔	200	A	250.00	#ffffff	5	 
+115.	SO S.T.	蘇	178	A	0.00	#ffffff	2	 
+116.	TAI C.O.	戴	217	A	210.00	#ffffff	5	 
+117.	TAM K.W.	樟	144	A	0.00	#ffffff	3	 
+118.	TAM M.F.	譚	121	A	0.00	#fff700	5	 
+119.	TANG C.H.	鄧	85		0.00	#ffffff	0	 
+120.	TAO M.	石	105	A	0.00	#ffff00	2	 
+121.	TITUS WONG	翔	184	A	380.00	#fafafa	4	 
+122.	TO C.F.	鋒	193	A	300.00	#ffffff	1	 
+123.	TO C.H.	杜	170	A	0.00	#ffff00	3	 
+124.	TO K.K.	光	107		0.00	#ffffff	0	 
+125.	TONG K.C.	唐	108		0.00	#ffffff	0	 
+126.	TSANG K.H.	曦	159		160.00	#fcfcfc	0	 
+127.	TSANG S.L.	曾	202	A	250.00	#ffffff	5	 
+128.	TSANG Y.F.	鋭	153	A	0.00		1	 
+129.	WAN S.M.	尹	131		0.00	#ffffff	0	 
+130.	WANG C.C.	昌	110	A	0.00	#ffff00	5	 
+131.	WONG C.K.	WONG C.K.	0		0.00		0	 
+132.	WONG C.O.	安	90		160.00	#fcfcfc	0	 
+133.	WONG C.S.	WONG C.S.	0		0.00		0	 
+134.	WONG H.K.	WONG H.K.	0		0.00		0	 
+135.	WONG H.T.	凱	208	A	250.00	#ffffff	4	 
+136.	WONG H.Y.	任	173	A	0.00	#fbf76f	4	 
+137.	WONG K.K.	祺	0		0.00	#ffffff	0	 
+138.	WONG K.S.	WONG K.S.	0		0.00		0	 
+139.	WONG K.Y.	怡	81		0.00		0	 
+140.	WONG W.F.	富	123	A	0.00	#ffff00	4	 
+141.	WONG W.S.	聲	175	A	0.00	#ffff00	4	 
+142.	WONG Y.C.	有	162		160.00	#faf9f9	0	 
+143.	YEUNG W.T.	田	109		0.00		0	 
+144.	YIP S.K.	強	62		0.00	#ffffff	0	 
+145.	YOUNG C.S.	楊	192	A	300.00	#ffffff	1	 
+146.	YU C.L.	YU C.L.	0		0.00		0	 
+147.	YU K.T.	泰	163	A	0.00		4	 
+148.	YU T.Y.	德	65		160.00	#faf9f9	0	 
+149.	YUEN C.Y.	仁	176	A	0.00	#ffffff	1	 
+150.	YUEN T.M.	阮	142	A	0.00		4
